@@ -41,6 +41,7 @@ FitVision AI aims to make movement analysis and basic body measurement more acce
 - Identify movement patterns.
 
 ### 4. Body Measurement
+
 Planned measurement capabilities include:
 - Height estimation.
 - Body proportions.
@@ -49,6 +50,7 @@ Planned measurement capabilities include:
 - Other camera-based physical measurements.
 
 ### 5. Fitness Intelligence
+
 Future capabilities:
 - Exercise recognition.
 - Repetition counting.
@@ -199,6 +201,7 @@ One of the major development objectives is estimating human height using camera-
 This requires more than simply counting pixels between the head and feet.
 
 The system will explore:
+
 - Camera calibration.
 - Camera-to-subject distance.
 - Perspective correction.
@@ -265,6 +268,7 @@ A dedicated GPU is not required for the initial development stages.
 FitVision AI is intended to prioritize user privacy.
 
 Future implementations should:
+
 - Process camera input locally where possible.
 - Avoid unnecessary storage of camera footage.
 - Obtain permission before accessing camera devices.
@@ -276,7 +280,7 @@ Future implementations should:
 
 **Vincent Mumo**
 
-Computer Science & Mathematics Student | Aspiring AI/ML Engineer
+AI & Machine Learning Engineer | Computer Vision Developer
 
 GitHub: [Vincentmumo-byte](https://github.com/Vincentmumo-byte)
 
@@ -288,6 +292,6 @@ This project is intended to be released under the MIT License. Add a `LICENSE` f
 
 ---
 
-### Building the future of intelligent fitness through computer vision. 🚀
+### Building the future of intelligent fitness through computer vision.
 
 **FitVision AI — See Movement. Understand the Body. Measure Intelligence.**
